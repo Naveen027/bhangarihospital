@@ -1,0 +1,393 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #ffffff;
+    color: #2c2c2c;
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+/* ===== HEADER ===== */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #0b4f6c;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 22px;
+}
+
+.brand h1 {
+    color: #fff;
+    font-size: 22px;
+}
+
+.brand p {
+    font-size: 12px;
+    color: #d6eef9;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hamburger {
+    display: none;
+    font-size: 26px;
+    color: #fff;
+    cursor: pointer;
+}
+
+/* ===== HERO ===== */
+.hero-section {
+    position: relative;
+    min-height: 95vh;
+
+    /* BACKGROUND IMAGE */
+    background:
+        linear-gradient(rgba(11, 79, 108, 0.75),
+            rgba(11, 79, 108, 0.75)),
+        url("images/main.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+
+.hero-content {
+    position: relative;
+    text-align: center;
+    color: #fff;
+    max-width: 800px;
+}
+
+.hero-content h2 {
+    font-size: 40px;
+    margin-bottom: 14px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    opacity: 0.95;
+}
+
+.hero-buttons {
+    margin-top: 26px;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    margin: 6px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.primary-btn {
+    background: #ffffff;
+    color: #0b4f6c;
+}
+
+.secondary-btn {
+    border: 2px solid #fff;
+    color: #fff;
+}
+
+/* ===== HOME DOCTORS ===== */
+.hero-doctors {
+    display: flex;
+    gap: 30px;
+    margin-top: 50px;
+    position: relative;
+    z-index: 2;
+    flex-wrap: wrap;
+}
+
+.doctor-home-card {
+    background: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.doctor-home-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.doctor-home-card h4 {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.doctor-home-card span {
+    font-size: 13px;
+    color: #0b4f6c;
+}
+
+/* ===== SECTIONS ===== */
+.section {
+    padding: 80px 20px;
+}
+
+.light {
+    background: #f3f7fb;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 32px;
+    color: #0b4f6c;
+}
+
+.section p {
+    font-size: 18px;
+    margin-bottom: 14px;
+}
+
+/* ===== DOCTORS DETAIL ===== */
+.doctor-detail-box {
+    background: #fff;
+    padding: 35px;
+    margin: 40px 0;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.doctor-detail-box h3 {
+    color: #0b4f6c;
+    margin-bottom: 5px;
+}
+
+.doctor-detail-box span {
+    font-size: 14px;
+    color: #555;
+}
+
+.doctor-detail-box ul {
+    margin-top: 15px;
+    padding-left: 18px;
+}
+
+.doctor-detail-box li {
+    margin-bottom: 8px;
+}
+
+/* ===== DEPARTMENTS ===== */
+.dept-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.dept-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.dept-card:hover {
+    transform: translateY(-6px);
+}
+
+.dept-card h4 {
+    color: #0b4f6c;
+    margin-bottom: 10px;
+}
+
+/* ===== TREATMENTS ===== */
+.treatment-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.treatment-box {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.treatment-box:hover {
+    transform: scale(1.03);
+}
+
+.treatment-box h4 {
+    color: #0b4f6c;
+    margin-bottom: 10px;
+}
+
+/* ===== CARE ===== */
+.care-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.care-box {
+    background: #fff;
+    padding: 28px;
+    border-left: 6px solid #0b4f6c;
+    border-radius: 8px;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== FORM ===== */
+form {
+    max-width: 480px;
+    margin: 30px auto 0;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+form textarea {
+    min-height: 100px;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    background: #0b4f6c;
+    color: #fff;
+    border: none;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/* ===== CONTACT SECTION ===== */
+.contact-flex{
+  display:flex;
+  gap:30px;
+  align-items:stretch;
+}
+
+.contact-info{
+  flex:1;
+  background:#ffffff;
+  padding:30px;
+  border-radius:10px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.contact-info h2{
+  color:#0b4f6c;
+  margin-bottom:20px;
+}
+
+.contact-info p{
+  margin-bottom:16px;
+  font-size:15px;
+}
+
+.contact-map{
+  flex:1;
+  border-radius:10px;
+  overflow:hidden;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.contact-map iframe{
+  width:100%;
+  height:100%;
+  min-height:320px;
+  border:0;
+}
+
+/* MOBILE VIEW */
+@media(max-width:768px){
+  .contact-flex{
+    flex-direction:column;
+  }
+
+  .contact-map iframe{
+    min-height:260px;
+  }
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #0b4f6c;
+    color: #fff;
+    text-align: center;
+    padding: 18px;
+    font-size: 14px;
+}
+
+/* ===== MOBILE ===== */
+@media(max-width:768px) {
+    nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #0b4f6c;
+        text-align: center;
+    }
+
+    nav a {
+        display: block;
+        padding: 14px;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .hero-content h2 {
+        font-size: 28px;
+    }
+
+    .hero-doctors {
+        justify-content: center;
+    }
+}
